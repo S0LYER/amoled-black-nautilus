@@ -45,7 +45,7 @@
 
 ## Installation
 ```
-https://github.com/S0LYER/amoled-black-nautilus
+git clone https://github.com/S0LYER/amoled-black-nautilus
 cd amoled-black-nautilus
 cp gtk.css ~/.config/gtk-4.0
 ```
