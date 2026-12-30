@@ -23,7 +23,7 @@
 
 <br>
 
-> [!IMPORTANT]
+> [!WARNING]
 >  This theme for all GTK apps and it's not only for nautilus. In nautilus it applies only on pannels, background, e.t.c. It doesn't choose a color of folders. [Click here if you want to change color of folders](https://github.com/GadzhievAleksandr/amoled-black-nautilus/blob/main/README.md#how-to-change-color-of-folders).
 
 ## Attention
@@ -39,7 +39,7 @@
 * Debian
 * Kali Linux
 
-> [!NOTE]
+> [!IMPORTANT]
 >  It works stable on theese distros. If you install it on other distros you can have some bugs. Please read it before installation.
 
 
@@ -49,6 +49,9 @@ git clone https://github.com/S0LYER/amoled-black-nautilus
 cd amoled-black-nautilus
 cp gtk.css ~/.config/gtk-4.0
 ```
+
+>[!NOTE]
+>If you need GTK-3 theme (for nemo) you can visit my other repo: https://github.com/S0LYER/nemo-amoled-black
 
 ## How to change color of folders
 * You need install nwg-look (if you haven't got it)
